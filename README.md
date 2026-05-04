@@ -30,21 +30,21 @@ A Claude Code skill that audits whether AI engines (ChatGPT, Perplexity, Gemini,
 **One-line install:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-rank/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ozanorhn/claude-rank/main/install.sh | bash
 ```
 
 **Manual install:**
 
 ```bash
 mkdir -p ~/.claude/skills/rank
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-rank/main/skills/rank/SKILL.md \
+curl -fsSL https://raw.githubusercontent.com/ozanorhn/claude-rank/main/skills/rank/SKILL.md \
   -o ~/.claude/skills/rank/SKILL.md
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-rank/main/skills/rank/checks.md \
+curl -fsSL https://raw.githubusercontent.com/ozanorhn/claude-rank/main/skills/rank/checks.md \
   -o ~/.claude/skills/rank/checks.md
 mkdir -p ~/.claude/skills/rank/templates
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-rank/main/skills/rank/templates/llms.md \
+curl -fsSL https://raw.githubusercontent.com/ozanorhn/claude-rank/main/skills/rank/templates/llms.md \
   -o ~/.claude/skills/rank/templates/llms.md
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-rank/main/skills/rank/templates/schema.md \
+curl -fsSL https://raw.githubusercontent.com/ozanorhn/claude-rank/main/skills/rank/templates/schema.md \
   -o ~/.claude/skills/rank/templates/schema.md
 ```
 

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # rank skill installer for Claude Code
-# Usage: curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-rank/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/ozanorhn/claude-rank/main/install.sh | bash
 
 set -euo pipefail
 
-REPO="YOUR_USERNAME/claude-rank"
+REPO="ozanorhn/claude-rank"
 BRANCH="main"
 BASE_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}"
 INSTALL_DIR="${HOME}/.claude/skills/rank"
